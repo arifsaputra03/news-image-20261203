@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Daily Ledger — Thursday, 3 December 2026</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1024px; height: 1024px; background: #f7f3e9; }
+  body { font-family: Georgia, 'Times New Roman', serif; color: #141210; }
+  .page { width: 1024px; height: 1024px; padding: 9px 20px 6px 20px; overflow: hidden; }
+  /* ---------- masthead ---------- */
+  .topline { display: flex; justify-content: space-between; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; border-bottom: 1px solid #141210; padding-bottom: 4px; }
+  .masthead { text-align: center; border-bottom: 4px double #141210; padding: 4px 0 6px 0; }
+  .masthead h1 { font-size: 46px; font-weight: 900; letter-spacing: .01em; line-height: 1; font-family: 'Playfair Display', Georgia, serif; }
+  .masthead .sub { display: flex; justify-content: space-between; font-size: 12.5px; margin-top: 4px; }
+  .masthead .sub b { text-transform: uppercase; letter-spacing: .08em; }
+  /* ---------- generic story styles ---------- */
+  h2.lead { font-size: 31px; line-height: 1.02; font-weight: 900; }
+  h3.big { font-size: 20px; line-height: 1.08; font-weight: 900; }
+  h4.med { font-size: 16.5px; line-height: 1.12; font-weight: 900; }
+  h5.small { font-size: 12.5px; line-height: 1.14; font-weight: 900; }
+  p { font-size: 11px; line-height: 1.19; text-align: justify; }
+  p.sm { font-size: 10.5px; line-height: 1.17; }
+  .deck { font-size: 13.5px; line-height: 1.28; font-style: italic; text-align: left; }
+  .byline { font-size: 10px; text-transform: uppercase; letter-spacing: .1em; color: #55504a; margin: 3px 0; }
+  .kicker { font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .14em; color: #8c1d18; }
+  .rule { border-top: 2px solid #141210; margin: 7px 0; }
+  .thin { border-top: 1px solid #141210; margin: 6px 0; }
+  .sect { font-size: 12px; font-weight: 900; letter-spacing: .22em; text-transform: uppercase; background: #141210; color: #f7f3e9; padding: 2px 8px; margin: 4px 0 4px 0; }
+  .sect.red { background: #8c1d18; }
+  /* ---------- layout rows ---------- */
+  .leadrow { display: flex; gap: 16px; margin-top: 8px; }
+  .leadmain { flex: 1.9; border-right: 1px solid #b9b2a2; padding-right: 14px; }
+  .leadside { flex: 1; }
+  .cols3 { column-count: 3; column-gap: 13px; margin-top: 4px; }
+  .cols3 p { margin-bottom: 5px; }
+  .tier2 { display: flex; gap: 16px; }
+  .tier2 > div { flex: 1; border-right: 1px solid #b9b2a2; padding-right: 12px; }
+  .tier2 > div:last-child { border-right: none; padding-right: 0; }
+  .grid4 { display: flex; gap: 14px; }
+  .grid4 > div { flex: 1; border-right: 1px solid #b9b2a2; padding-right: 11px; }
+  .grid4 > div:last-child { border-right: none; padding-right: 0; }
+  .item { margin-bottom: 4px; }
+  .item h5, .item h4 { margin-bottom: 2px; }
+  /* ---------- boxes ---------- */
+  .box { border: 1.5px solid #141210; padding: 6px 8px; background: #efe9da; }
+  .box h6 { font-size: 11.5px; letter-spacing: .18em; text-transform: uppercase; border-bottom: 1px solid #141210; padding-bottom: 3px; margin-bottom: 4px; }
+  .box table { width: 100%; border-collapse: collapse; font-size: 10.5px; }
+  .box td { padding: 0.6px 0; }
+  .box td.r { text-align: right; font-variant-numeric: tabular-nums; }
+  .down { color: #8c1d18; font-weight: 700; }
+  .up { color: #1d5c2e; font-weight: 700; }
+  .footer { border-top: 4px double #141210; margin-top: 5px; padding-top: 3px; font-size: 10px; line-height: 1.3; display: flex; justify-content: space-between; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="topline">
+    <span>Vol. CXLI &nbsp;·&nbsp; No. 337</span>
+    <span>The world's news, on one page</span>
+    <span>Price: One moment of your attention</span>
+  </div>
+
+  <div class="masthead">
+    <h1>The Daily Ledger</h1>
+    <div class="sub">
+      <span><b>Thursday, 3 December 2026</b></span>
+      <span>World Edition &nbsp;·&nbsp; 36 stories on this page</span>
+      <span>thedailyledger.example</span>
+    </div>
+  </div>
+
+  <!-- ================= LEAD ROW ================= -->
+  <div class="leadrow">
+    <div class="leadmain">
+      <div class="kicker">Obituary · Markets · The end of an era</div>
+      <h2 class="lead">WARREN BUFFETT, THE ORACLE OF OMAHA, DIES AT 96</h2>
+      <p class="deck">He turned a failing textile mill into a trillion-dollar empire, preached patience to a frenzied market, and pledged nearly all of it away.</p>
+      <div class="byline">By our business desk · Omaha, Nebraska</div>
+      <div class="cols3">
+        <p>Warren Buffett, the billionaire investor whose plain-spoken wisdom and six decades of market-beating returns made him the most trusted name in American capitalism, has died aged 96. Berkshire Hathaway announced the death, prompting tributes worldwide.</p>
+        <p>Buffett bought control of Berkshire, then a struggling textile maker, in 1965 and rebuilt it into a conglomerate spanning insurance, railways, energy and a vast stock portfolio. A $1,000 invested in 1965 grew into tens of millions — a record no modern manager has matched. "Be fearful when others are greedy, and greedy when others are fearful," he advised.</p>
+        <p>His will directs that nearly all of his remaining fortune be given away within a decade of his death.</p>
+      </div>
+    </div>
+
+    <div class="leadside">
+      <div class="kicker">Russia–Ukraine war</div>
+      <h3 class="big">Russian strikes kill at least 24 across Ukraine</h3>
+      <div class="byline">Kyiv</div>
+      <p>Russian drones and missiles tore into Ukraine overnight, killing at least 24 people nationwide and damaging the German embassy. A missile smashed into a Kyiv shopping centre, killing at least four. Berlin summoned Russia's ambassador.</p>
+      <div class="thin"></div>
+      <div class="kicker">The markets at a glance</div>
+      <div class="box" style="margin-top:4px;">
+        <h6>Markets · Thu morning</h6>
+        <table>
+          <tr><td>Bitcoin</td><td class="r">$52,400</td><td class="r down">−10.9%</td></tr>
+          <tr><td>Gold</td><td class="r">—</td><td class="r up">+2.9%</td></tr>
+          <tr><td>Yen / dollar</td><td class="r">160.6</td><td class="r">—</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="rule"></div>
+
+  <!-- ================= TIER 2 ================= -->
+  <div class="tier2">
+    <div>
+      <div class="kicker">Iran war · Strait of Hormuz</div>
+      <h3 class="big">Tanker hits mine in Hormuz; Iran strikes ships, drones</h3>
+      <p style="margin-top:3px;">An oil tanker exploded and caught fire after striking a sea mine while leaving the Strait of Hormuz via an unauthorised southern route, Iran's Revolutionary Guard said.</p>
+    </div>
+    <div>
+      <div class="kicker">Climate</div>
+      <h3 class="big">November: first month above 2°C of warming</h3>
+      <p style="margin-top:3px;">Earth averaged more than 2.05°C above pre-industrial temperatures in November — shattering the monthly record by over a quarter of a degree.</p>
+    </div>
+    <div>
+      <div class="kicker">Technology · Washington</div>
+      <h3 class="big">Nvidia's Huang grilled over chips reaching China</h3>
+      <p style="margin-top:3px;">Nvidia chief Jensen Huang faced a Senate Banking hearing over AI chips surfacing in China.</p>
+    </div>
+  </div>
+
+  <!-- ================= WORLD ================= -->
+  <div class="sect">World</div>
+  <div class="grid4">
+    <div>
+      <div class="item">
+        <h5>World court rules Myanmar committed genocide against Rohingya</h5>
+        <p class="sm">The International Court of Justice ruled Myanmar committed genocide against the Rohingya minority.</p>
+      </div>
+      <div class="item">
+        <h5>Senate passes Epstein files bill</h5>
+        <p class="sm">The Senate unanimously passed the Epstein Files Transparency Act II.</p>
+      </div>
+      <div class="item">
+        <h5>Supreme Court poised to overturn assault-weapons bans</h5>
+        <p class="sm">Conservative justices signalled they could strike down state AR-15 bans.</p>
+      </div>
+    </div>
+    <div>
+      <div class="item">
+        <h5>Migrant boat sinks off Mauritania; over 100 feared dead</h5>
+        <p class="sm">More than 100 people are feared dead after a migrant boat sank off Mauritania.</p>
+      </div>
+      <div class="item">
+        <h5>Houthi missile debris injures four</h5>
+        <p class="sm">Debris from an intercepted Houthi missile injured four people in Riyadh, Saudi civil defence said.</p>
+      </div>
+      <div class="item">
+        <h5>Eisenkot moves closer to unseating Netanyahu</h5>
+        <p class="sm">Prime minister-elect Eisenkot moved back on track to form a coalition.</p>
+      </div>
+    </div>
+    <div>
+      <div class="item">
+        <h5>Rubio: Poland may down Russian missiles over Ukraine</h5>
+        <p class="sm">Rubio told NATO Poland may shoot down Russian missiles over Ukraine; Moscow is not serious about peace.</p>
+      </div>
+      <div class="item">
+        <h5>Winter storms flood 20,000 tents in Gaza</h5>
+        <p class="sm">Heavy rain flooded thousands of shelters; officials said over 20,000 tents were damaged.</p>
+      </div>
+    </div>
+    <div>
+      <div class="item">
+        <h5>India's parliament votes to expand and redraw the map</h5>
+        <p class="sm">The Rajya Sabha passed bills to expand the legislature and redraw electoral boundaries.</p>
+      </div>
+      <div class="item">
+        <h5>Army review: radar missed drone in deadly Kuwait attack</h5>
+        <p class="sm">A U.S. Army review of the March Port Shuaiba attack that killed six soldiers found radars missed the drone.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= BUSINESS ================= -->
+  <div class="sect">Business &amp; Markets</div>
+  <div class="grid4">
+    <div>
+      <div class="item">
+        <h5>Bitcoin crashes to $52,400 on NSA quantum warning</h5>
+        <p class="sm">Bitcoin fell over 10% to $52,400, a two-year low.</p>
+      </div>
+    </div>
+    <div>
+      <div class="item">
+        <h5>U.S. services activity expands again in November</h5>
+        <p class="sm">The ISM services index rose to 55.8 in November from 54.5.</p>
+      </div>
+    </div>
+    <div>
+      <div class="item">
+        <h5>Layoff plans surged in November, Challenger says</h5>
+        <p class="sm">U.S. employers announced 75,321 job cuts in November.</p>
+      </div>
+    </div>
+    <div>
+      <div class="item">
+        <h5>Ford recalls 704,000 vehicles over CO hazard</h5>
+        <p class="sm">Ford is recalling about 704,000 U.S. vehicles over a CO hazard.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= SCIENCE / TECH / HEALTH ================= -->
+  <div class="sect">Science, Health &amp; Technology</div>
+  <div style="display:flex; gap:14px;">
+    <div style="flex:3;">
+      <div class="grid4" style="gap:12px;">
+        <div>
+          <div class="item">
+            <h5>Google unveils faster Gemini 4 Live voice AI</h5>
+            <p class="sm">Google revealed Gemini 4 Live, a voice AI that starts speaking before users finish.</p>
+          </div>
+          <div class="item">
+            <h5>Pentagon confirms Chinese space-weapon test</h5>
+            <p class="sm">A Pentagon official confirmed China demonstrated a space weapon.</p>
+          </div>
+        </div>
+        <div>
+          <div class="item">
+            <h5>Wegovy for serious fatty liver disease on the NHS</h5>
+            <p class="sm">Patients in England with severe fatty liver disease could receive Wegovy on the NHS.</p>
+          </div>
+          <div class="item">
+            <h5>Food output up 62%, hunger persists</h5>
+            <p class="sm">Global farm output rose 62% since 2000, the FAO said; 645 million went hungry.</p>
+          </div>
+        </div>
+        <div>
+          <div class="item">
+            <h5>Strongest El Niño on record to run into 2027</h5>
+            <p class="sm">The WMO warned the strongest El Niño since 1950 will persist past its peak.</p>
+          </div>
+          <div class="item">
+            <h5>Anthropic fast-tracked into Nasdaq-100</h5>
+            <p class="sm">Anthropic joins the Nasdaq-100 weeks after debuting.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style="flex:1;">
+      <div class="box">
+        <h6>Weather today</h6>
+        <table>
+          <tr><td>London</td><td class="r">7°C · rain</td></tr>
+          <tr><td>New York</td><td class="r">3°C · clear</td></tr>
+          <tr><td>Kyiv</td><td class="r">−2°C · snow</td></tr>
+          <tr><td>Jakarta</td><td class="r">31°C · storms</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= SPORT ================= -->
+  <div class="sect red">Sport</div>
+  <div class="grid4">
+    <div>
+      <div class="item">
+        <h5>Barnes double sinks Man Utd at St James' Park</h5>
+        <p class="sm">Harvey Barnes scored twice as Newcastle beat Man Utd 2–1.</p>
+      </div>
+    </div>
+    <div>
+      <div class="item">
+        <h5>Late Ouattara strike holds Arsenal, cuts lead to four</h5>
+        <p class="sm">Ouattara's 88th-minute goal earned Brentford a 1–1 draw with Arsenal.</p>
+      </div>
+    </div>
+    <div>
+      <div class="item">
+        <h5>Chelsea's stoppage-time heist stuns Crystal Palace</h5>
+        <p class="sm">Colwill (94') and Estevao (96') sealed a 2–1 Chelsea win.</p>
+      </div>
+    </div>
+    <div>
+      <div class="item">
+        <h5>Barça edge Atlético; Madrid rout Sociedad</h5>
+        <p class="sm">Barcelona beat Atlético 2–1; Madrid won 4–0, Frankfurt 5–2 Dortmund, Juventus 2–1 Sassuolo.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span><b>ALSO TODAY:</b> Nepal declares 3,915 flood-missing dead · Denmark and France sign nuclear-deterrence pact · Brazil's economy shrinks for first time in five years · U.S. jobless claims fall to 181,000 · Europe's extreme summer cost $120bn · U.S. cuts off Pakistani bank over Iran sanctions · Canada concedes it will miss its 2030 climate target · © 2026 The Daily Ledger.</span>
+  </div>
+
+</div>
+</body>
+</html>
